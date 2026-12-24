@@ -14,7 +14,7 @@ namespace Avalonia.MusicStore.Views
 				action(ViewModel!.ShowDialog.RegisterHandler(DoShowDialog)));
 		}
 
-		private async Task DoShowDialog(InteractionContext<MusicStoreViewModel, AlbumViewModel?> interaction)
+		private async Task DoShowDialog(IInteractionContext<MusicStoreViewModel, AlbumViewModel?> interaction)
 		{
 			var dialog = new MusicStoreWindow();
 			dialog.DataContext = interaction.Input;
